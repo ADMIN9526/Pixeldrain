@@ -1,0 +1,19 @@
+[
+  {
+    "packageName": "com.yourname.viking.pixeldrain",
+    "name": "Pixeldrain",
+    "version": 1,
+    "baseUrl": "https://example.com",
+    "description": "Pixeldrain plugin for MyVikingRepo",
+    "authors": [
+      "Developer"
+    ],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "Others"
+    ],
+    "url": "https://raw.githubusercontent.com/ADMIN9526/pixeldrain/main/dist/com.yourname.viking.pixeldrain.sky"
+  }
+]
